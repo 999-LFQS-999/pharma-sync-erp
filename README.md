@@ -645,18 +645,18 @@ El ERP se encuentra completamente operativo y desplegado de manera continua en l
 
 ### 🎓 Equipo de Desarrollo (Integrantes)
 
-| #  | Nombre Completo                   | Carrera / Especialidad             | Registro / CU | Rol en el Proyecto / Enlace                                                 |
-| --- | --------------------------------- | ---------------------------------- | ------------- | --------------------------------------------------------------------------- |
-| 1  | **Quispe Sullca Luis Fernando**   | Ing. en Ciencias de la Computación | `111-558`     | [**Desarrollador Principal (Gengar-pro)**](https://github.com/Gengar-pro) 🚀 |
-| 2  | **Calatayud Mamani Alex Josué**   | Ing. de Sistemas                   | `35-6193`     | Colaborador                                                                 |
-| 3  | **Chambi Condori Janet**          | Ing. de Sistemas                   | `35-6154`     | Colaboradora                                                                |
-| 4  | **Jurado Mamani Melany Shelen**   | Ing. de Sistemas                   | `35-6181`     | Colaboradora                                                                |
-| 5  | **Macuchapi Fernandez Daner**     | Ing. de Sistemas                   | `35-6142`     | Colaborador                                                                 |
-| 6  | **Mamani Isla Limbert**           | Ing. de Sistemas                   | `35-6151`     | Colaborador                                                                 |
-| 7  | **Mendoza Sandoval Kevin Yhamil** | Ing. de Sistemas                   | `35-6197`     | Colaborador                                                                 |
-| 8  | **Quispe Anagua Jhon Christian**  | Ing. de Sistemas                   | `35-6192`     | Colaborador                                                                 |
-| 9  | **Ramirez Luna Elizabeth**        | Ing. de Sistemas                   | `35-6136`     | Colaboradora                                                                |
-| 10 | **Sandoval Maribel**              | Ing. de Sistemas                   | `35-6200`     | Colaboradora                                                                |
+| #  | Nombre Completo                   | Carrera / Especialidad             | Rol en el Proyecto / Enlace                                                 |
+| --- | --------------------------------- | ---------------------------------- | --------------------------------------------------------------------------- |
+| 1  | **Quispe Sullca Luis Fernando**   | Ing. en Ciencias de la Computación | [**Desarrollador Principal (999-LFQS-999)**](https://github.com/999-LFQS-999) 🚀 |
+| 2  | **Calatayud Mamani Alex Josué**   | Ing. de Sistemas                   | Colaborador                                                                 |
+| 3  | **Chambi Condori Janet**          | Ing. de Sistemas                   | Colaboradora                                                                |
+| 4  | **Jurado Mamani Melany Shelen**   | Ing. de Sistemas                   | Colaboradora                                                                |
+| 5  | **Macuchapi Fernandez Daner**     | Ing. de Sistemas                   | Colaborador                                                                 |
+| 6  | **Mamani Isla Limbert**           | Ing. de Sistemas                   | Colaborador                                                                 |
+| 7  | **Mendoza Sandoval Kevin Yhamil** | Ing. de Sistemas                   | Colaborador                                                                 |
+| 8  | **Quispe Anagua Jhon Christian**  | Ing. de Sistemas                   | Colaborador                                                                 |
+| 9  | **Ramirez Luna Elizabeth**        | Ing. de Sistemas                   | Colaboradora                                                                |
+| 10 | **Sandoval Maribel**              | Ing. de Sistemas                   | Colaboradora                                                                |
 
 - **Antigravity AI** — *Soporte y Modelado de Inteligencia Artificial (Pair Programmer & Senior Writer)*
 
