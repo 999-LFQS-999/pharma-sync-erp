@@ -40,8 +40,8 @@ El acceso al ERP está protegido por perfiles de usuario con roles diferenciados
 La suite Pharma-Sync está construida bajo los más altos estándares de desarrollo frontend moderno y servicios distribuidos:
 
 ```mermaid
-graph TD
-    subgraph ClientSide ["LADO DEL CLIENTE - Desplegado en Render como Sitio Estático"]
+flowchart TD
+    subgraph ClientSide["LADO DEL CLIENTE - Desplegado en Render como Sitio Estático"]
         A["React 18 UI / Layout.jsx"]
         B["AppContext.jsx - Gestor de Estado"]
         C["Cola de Transacciones Offline"]
@@ -49,7 +49,7 @@ graph TD
         E["Base de Datos LocalStorage"]
     end
 
-    subgraph CloudBackend ["BACKEND EN LA NUBE - BaaS"]
+    subgraph CloudBackend["BACKEND EN LA NUBE - BaaS"]
         F["Instancia Cloud de Supabase"]
         G["Tabla public.pharma_sync"]
     end
