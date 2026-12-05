@@ -585,14 +585,13 @@ create policy "Habilitar edicion publica anon"
 ### 2. Clonar el repositorio y acceder a la carpeta principal
 
 ```bash
-git clone https://github.com/Gengar-pro/ODOO-ERP.git
-cd ODOO-ERP
+git clone https://github.com/999-LFQS-999/pharma-sync-erp.git
+cd pharma-sync-erp
 ```
 
-### 3. Instalar las dependencias en el subdirectorio de producción
+### 3. Instalar las dependencias en el directorio del proyecto
 
 ```bash
-cd ODOO-ERP
 npm install
 ```
 
