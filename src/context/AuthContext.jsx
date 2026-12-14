@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useState } from 'react';
 import { IS_SHOWCASE, demoAdapter, apiAdapter } from '../repositories/index.js';
 import { canAccessWorkspace, getDefaultRouteForRole } from '../core/rbac.js';
 

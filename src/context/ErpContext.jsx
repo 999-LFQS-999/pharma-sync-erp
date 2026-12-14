@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect, useMemo } from 'react';
+import { createContext, useContext, useState, useEffect, useMemo } from 'react';
 import { demoAdapter, apiAdapter, IS_SHOWCASE } from '../repositories/index.js';
 import { computeProductSummary } from '../core/fefo.js';
 import { useAuth } from './AuthContext.jsx';
