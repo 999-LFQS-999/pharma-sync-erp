@@ -1,0 +1,33 @@
+services:
+  # 1. Vitrina Interactiva Gratuita (Static Site - carga instantanea, no se duerme)
+  - type: web
+    name: pharmasync-erp-showcase
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_APP_MODE
+        value: showcase
+      - key: VITE_WHATSAPP_NUMBER
+        value: "59170000000"
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+
+  # 2. Backend de Produccion (Descomentar / habilitar al conectar PostgreSQL gestionado)
+  # - type: web
+  #   name: pharmasync-erp-api
+  #   runtime: node
+  #   rootDir: server
+  #   buildCommand: npm install
+  #   startCommand: npm start
+  #   envVars:
+  #     - key: DATABASE_URL
+  #       fromDatabase:
+  #         name: pharmasync-db
+  #         property: connectionString
+  #     - key: JWT_SECRET
+  #       generateValue: true
+  #     - key: CORS_ORIGIN
+  #       value: https://pharmasync-erp-showcase.onrender.com
