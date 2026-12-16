@@ -116,7 +116,9 @@ export default function PublicCatalogPage() {
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <span style={{ fontSize: '12.5px', color: '#CBD5E1' }}>
-              Stock vigente actualizado · WhatsApp: +{String(settings.whatsappPhone || '59170000000').replace(/\D+/g, '')}
+              {String(settings.whatsappPhone || '').replace(/\D+/g, '')
+                ? `Stock vigente actualizado · WhatsApp: +${String(settings.whatsappPhone).replace(/\D+/g, '')}`
+                : 'Stock vigente actualizado · WhatsApp: Configurable desde Admin'}
             </span>
             <button
               type="button"

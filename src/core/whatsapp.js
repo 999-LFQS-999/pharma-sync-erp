@@ -4,8 +4,7 @@ export function formatCurrency(amount, symbol = 'Bs.') {
 }
 
 export function sanitizePhoneNumber(phone) {
-  const digits = String(phone || '').replace(/\D+/g, '');
-  return digits || '59170000000';
+  return String(phone || '').replace(/\D+/g, '');
 }
 
 export function buildWhatsAppOrderMessage({
@@ -59,5 +58,7 @@ export function buildWhatsAppOrderMessage({
 export function buildWhatsAppUrl(phone, message) {
   const cleanPhone = sanitizePhoneNumber(phone);
   const encoded = encodeURIComponent(message || '');
-  return `https://wa.me/${cleanPhone}?text=${encoded}`;
+  return cleanPhone
+    ? `https://wa.me/${cleanPhone}?text=${encoded}`
+    : `https://wa.me/?text=${encoded}`;
 }

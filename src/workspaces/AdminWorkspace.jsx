@@ -96,7 +96,7 @@ export default function AdminWorkspace() {
             </div>
             <div>
               <label style={{ fontSize: '12px', fontWeight: 600 }}>Número Oficial WhatsApp (formato E.164 sin +)</label>
-              <input className="ps-input" value={whatsappPhone} onChange={(e) => setWhatsappPhone(e.target.value)} required />
+              <input className="ps-input" value={whatsappPhone} onChange={(e) => setWhatsappPhone(e.target.value)} placeholder="Ej. 5917XXXXXXX (opcional)" />
             </div>
             {statusMsg && <div style={{ fontSize: '12.5px', color: 'var(--success)', fontWeight: 600 }}>{statusMsg}</div>}
             <button type="submit" className="ps-btn ps-btn-primary">

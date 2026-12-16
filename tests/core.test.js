@@ -77,4 +77,8 @@ test('WhatsApp builder formats order items, prescription notice, and encodes URL
   const url = buildWhatsAppUrl('+591 70000000', msg);
   assert.ok(url.startsWith('https://wa.me/59170000000?text='));
   assert.ok(url.includes('Paracetamol'));
+
+  assert.equal(sanitizePhoneNumber(''), '');
+  const genericUrl = buildWhatsAppUrl('', msg);
+  assert.ok(genericUrl.startsWith('https://wa.me/?text='));
 });

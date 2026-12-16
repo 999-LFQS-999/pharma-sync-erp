@@ -15,7 +15,7 @@ export function createInitialDemoState() {
       nit: '1029384021',
       currencySymbol: 'Bs.',
       taxRate: 0.13,
-      whatsappPhone: import.meta.env?.VITE_WHATSAPP_NUMBER || '59170000000',
+      whatsappPhone: import.meta.env?.VITE_WHATSAPP_NUMBER || '',
       address: 'Av. Hernando Siles #412, Sucre - Bolivia',
     },
     users: [
