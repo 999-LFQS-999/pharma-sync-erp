@@ -4,13 +4,15 @@
 
 <br />
 
-[![React](https://img.shields.io/badge/Frontend-React%2018%20%2B%20Router%20Lazy-61DAFB?logo=react&logoColor=black&style=for-the-badge)](https://react.dev/) [![Backend](https://img.shields.io/badge/API-Node.js%20%2B%20Express%20%2B%20JWT-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)](server/src/app.js) [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2016%20FEFO-4169E1?logo=postgresql&logoColor=white&style=for-the-badge)](server/db/schema.sql) [![WhatsApp](https://img.shields.io/badge/Catalogo-Publico%20%2B%20WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](src/pages/PublicCatalogPage.jsx) [![Docker](https://img.shields.io/badge/Deploy-Render%20%2B%20Docker%20Compose-2496ED?logo=docker&logoColor=white&style=for-the-badge)](docker-compose.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render%20Online-00E5FF?logo=render&logoColor=black&style=for-the-badge)](https://pharmasync-erp-showcase.onrender.com) [![React](https://img.shields.io/badge/Frontend-React%2018%20%2B%20Router%20Lazy-61DAFB?logo=react&logoColor=black&style=for-the-badge)](https://react.dev/) [![Backend](https://img.shields.io/badge/API-Node.js%20%2B%20Express%20%2B%20JWT-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)](server/src/app.js) [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL%2016%20FEFO-4169E1?logo=postgresql&logoColor=white&style=for-the-badge)](server/db/schema.sql) [![WhatsApp](https://img.shields.io/badge/Catalogo-Publico%20%2B%20WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](src/pages/PublicCatalogPage.jsx) [![Docker](https://img.shields.io/badge/Deploy-Render%20%2B%20Docker%20Compose-2496ED?logo=docker&logoColor=white&style=for-the-badge)](docker-compose.yml)
 
 </div>
 
 ---
 
 ## 🎯 Resumen Ejecutivo
+
+🌐 **Demo Interactiva en Vivo:** [https://pharmasync-erp-showcase.onrender.com](https://pharmasync-erp-showcase.onrender.com)
 
 **PharmaSync ERP v2.0** evoluciona de prototipo modular a una arquitectura **Dual-Mode lista para demostrar en Render.com y operar en farmacia real**:
 
